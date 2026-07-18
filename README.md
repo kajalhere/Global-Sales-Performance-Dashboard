@@ -10,15 +10,15 @@ The dashboard is designed to help business users monitor key performance indicat
 
 ## Executive Overview
 
-![Executive Overview](images/dashboard-overview.png)
+![Executive Overview](images/Dashboard-Overview.png)
 
 ## Product Performance Analysis
 
-![Product Performance Analysis](images/product-performance.png)
+![Product Performance Analysis](images/Product-Performance.png)
 
 ## Customer & Regional Analysis
 
-![Customer & Regional Analysis](images/customer-regional-analysis.png)
+![Customer & Regional Analysis](images/Customer-Regional-Analysis.png)
 
 ---
 
